@@ -30,22 +30,3 @@ pdflatex -interaction=nonstopmode -halt-on-error -output-directory=../../v3 brun
 ~~~
 
 Both V3 PDFs are two-page A4 documents with selectable text and a single-column layout.
-
-## Role-targeted English editions
-
-The role-focused editions provide specialized versions for Applied AI and Machine Learning Engineering or Data Science:
-
-- [Applied AI / Machine Learning Engineer PDF](Bruno_Henrique_Nunes_Applied_AI_ML_Engineer_EN.pdf)
-- [Data Scientist PDF](Bruno_Henrique_Nunes_Data_Scientist_EN.pdf)
-- [Shared LaTeX source](source/resume-common.tex)
-
-## Earlier versions
-
-Historical CV editions:
-
-- [Archived English V2 PDF](v2/bruno_henrique_nunes_v2.pdf) and [LaTeX source](source/v2/bruno_henrique_nunes_v2.tex)
-- [Archived Portuguese V2 PDF](v2/bruno_henrique_nunes_PT_v2.pdf) and [LaTeX source](source/v2/bruno_henrique_nunes_PT_v2.tex)
-
-- [Earlier English CV](Bruno%20Henrique%20Nunes_english.pdf)
-- [Earlier Automation Developer CV](Bruno%20Henrique%20Nunes_Automation_Developer.pdf)
-- [Earlier Portuguese automation CV source](Bruno%20Henrique%20Nunes_Desenvolvedor_de_automacoes.docx)
